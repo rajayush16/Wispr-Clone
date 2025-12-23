@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Sora:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: 248 244 240;
+  --panel: 255 255 255;
+  --ink: 20 20 20;
+  --accent: 16 185 129;
+  --accent-dark: 4 120 87;
+  --danger: 239 68 68;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Sora', ui-sans-serif, system-ui;
+  color: rgb(var(--ink));
+  background: radial-gradient(circle at top left, rgba(16, 185, 129, 0.15), transparent 45%),
+    radial-gradient(circle at bottom right, rgba(245, 158, 11, 0.12), transparent 55%),
+    rgb(var(--bg));
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.bg-grid {
+  background-image: linear-gradient(transparent 95%, rgba(15, 23, 42, 0.08) 95%),
+    linear-gradient(90deg, transparent 95%, rgba(15, 23, 42, 0.08) 95%);
+  background-size: 36px 36px;
+}
+
+.glass-panel {
+  background: rgba(var(--panel), 0.86);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.12);
+}
